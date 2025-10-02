@@ -1,0 +1,77 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: url('Pemandangan.jpg');
+    background-size: cover;
+    font-family: 'Arial Narrow Bold', sans-serif;
+}
+
+.login-box {
+    width: 600px;
+    margin: 200px auto;
+    background: rgba(225, 225, 225, 0.1);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(225, 225, 225, 0.2);
+    padding: 20px;
+}
+
+.login-table {
+    width: 100%;
+    border-spacing: 10px;
+    color: white;
+}
+
+.login-header {
+    text-align: center;
+    font-size: 24px;
+    padding-bottom: 10px;
+    font-weight: bold;
+}
+
+.input-field {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background: rgba(225, 225, 225, 0.2);
+    color: white;
+    outline: none;
+}
+
+.input-field::placeholder{
+    color: #eee;
+}
+
+.remember-forgot {
+    font-size: 14px;
+    text-align: left;
+    color: white;
+}
+.remember-forgot a {
+    color: #fff;
+    text-decoration: underline;
+    font-size: 12px;
+}
+
+.login-button {
+    width: 100%;
+    padding: 10px;
+    background: white;
+    color: black;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.register.link {
+    font-size: 13px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.register.link a {
+    color: white;
+    text-decoration: underline;
+}
